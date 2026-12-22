@@ -24,6 +24,10 @@ the mobile app completes the loop: start or stop recording, trigger sos with a t
 
 when sos goes off, family, friends, and even nearby saheli users get notified instantly. danger becomes visible. safety becomes collective.  
 
+![Map of the four buttons on the SOS screen. SOS vibrates the phone, sounds the buzzer and counts down five seconds, then shows Emergency Alert Sent. Share Location shows Location Shared. Call Emergency and Find Nearby Help show Feature Coming Soon. All four paths stop on the phone's side of a river. Emergency contacts and emergency services are on the far side: no message, call or location is sent.](docs/images/sos-stays-on-phone.png)
+
+***In this prototype the SOS alert is simulated.** The app says the alert was sent, but no contact, message, call or location leaves the phone, and cancelling hides the countdown without stopping that message. Do not rely on it in an emergency: call your local emergency number.*
+
 ---
 
 ## what makes it different
@@ -84,6 +88,14 @@ safety becomes not just personal but communal.
 
 phase 1 is app-only:  
 use the phone camera as a stand-in, sos button, safe route navigation, donation module, ai noise detection simulated.  
+
+![Layers of cut paper showing what each of the six tabs does. Working on the phone: Emergency vibrates, buzzes and counts down; Community counts alerts for four filters; AI Assistant matches words to fixed replies; Profile saves dark mode. Sample content: three routes, four reports, three delivery reports and the profile counts. Not built yet: sending alerts, sharing location, calls, route search and navigation, filtering and reporting alerts, AI answers, payments, device gifts, contact, location and privacy settings, and hiding samples.](docs/images/what-each-tab-does.png)
+
+*What each tab does in the current code. Routes, reports, deliveries and totals are sample values written into the code, not live data. The app does not use the camera, microphone, a map or a server yet.*
+
+![Six stacked layers of keywords checked in order: unsafe or walking alone, route or destination, emergency or contact, harassment or uncomfortable, help or advice, then a general reply. What should I do if I feel unsafe walking alone stops at the first layer. I feel uncomfortable on this route stops at the second and never reaches the harassment layer, which also fits. Someone is following me matches nothing and gets the general reply.](docs/images/assistant-keyword-order.png)
+
+*How the assistant tab picks a reply: fixed text chosen by the first keyword found, with no AI model. The first message is a suggestion built into the app; the other two are examples run through the app's own function.*
 
 phase 2 brings in hardware:  
 esp32-cam pin with night vision, trust light, buzzer, haptic alerts, cloud uploads synced with the app.  
